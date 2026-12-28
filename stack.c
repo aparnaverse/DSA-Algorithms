@@ -8,43 +8,18 @@
  int top=-1;
  
 
-int main(){
- int ch ;
- int item =50;
- 
 
- printf("STACK OPERATION");
- printf("Select operation to conduct");
- printf("1.PUSH \n 2.POP\n 3.DISPAY\n 4.EXIT");
- scanf("%d",&ch);
- switch(ch){
-  case 1: PUSH(item);  // pass value of item in push operation
-         break;
-
-  case 2: POP();
-         break;
-  
-  case 3: DISPLAY();
-        break;
-
-  case 4: printf("Existing program");   /// In place of exit(0) write return 0 as return 0 will only terminate main function but exit(0) will terminate the whole program immediatey
-  return 0;
-
-  default: 
-  printf("Invalid choice\n");
-
- }
-
- return 0;
-}
 
 //When push function is called;
-void PUSH(int item){
+void PUSH(){
+  int e;
   if(top==size-1){
     printf("Stack overflow");
   }else{
+    printf("Enter your element\n");
+    scanf("%d",&e);
     top=top+1;
-    stack[top]=item;
+    stack[top]=e;
   }
 
 }
@@ -74,3 +49,33 @@ void DISPLAY(){
 
 }
 
+
+int main(){
+ int ch ;
+ int item =50;
+ 
+
+ printf("STACK OPERATION");
+ printf("Select operation to conduct");
+ printf("1.PUSH \n 2.POP\n 3.DISPAY\n 4.EXIT\n");
+ scanf("%d",&ch);
+ switch(ch){
+  case 1: PUSH();  // pass value of item in push operation
+         break;
+
+  case 2: POP();
+         break;
+  
+  case 3: DISPLAY();
+        break;
+
+  case 4: printf("Existing program");   /// In place of exit(0) write return 0 as return 0 will only terminate main function but exit(0) will terminate the whole program immediatey
+  return 0;
+
+  default: 
+  printf("Invalid choice\n");
+
+ }
+
+ return 0;
+}
