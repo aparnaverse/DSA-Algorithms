@@ -21,6 +21,22 @@ void enqueue(int item){
      }
   }
 }
+
+void dequeue(){
+  if(front==-1){
+    printf("Queue Underflow\n");
+  }
+  else{
+     int item = queue[front];
+    
+    if(front == rear){
+      front =-1;
+      rear =-1;
+    }else{
+      front= (front+1)%size;
+    }
+  }
+}
 int main(){
   return 0;
 }
